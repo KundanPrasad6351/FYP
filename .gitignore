@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.venv/
+env/
+build/
+
+# Models
+models/*.joblib
+models/*.h5
+models/*.pkl
+
+# Logs
+*.log
+
+# Docker
+docker-data/
+*.tar
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Flutter
+flutter_app/heart_mobile/build/
+flutter_app/heart_mobile/.dart_tool/
+flutter_app/heart_mobile/.packages
+flutter_app/heart_mobile/ios/Pods/
+
+# Node
+node_modules/
